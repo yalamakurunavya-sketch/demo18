@@ -1,0 +1,31 @@
+body{
+    margin: 100px;
+}
+span{
+    font-size: 20px;
+}
+.container{
+    display: flex;
+    text-align: center;
+}
+.line{
+    width: 25px;
+    border: 2px solid black;
+    margin: auto;
+}
+p{
+    font-size: 18px;
+    font-weight:-100;
+}
+a{
+    text-decoration: none;
+    color: black;
+    border: 2px solid black;
+    width: 100px;
+    padding: 5px;
+    cursor: pointer;
+}
+a:hover{
+    background-color: green;
+    color: white;
+}
